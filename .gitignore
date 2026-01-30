@@ -1,0 +1,19 @@
+# Node Modules
+**/node_modules/
+
+# Build output
+backend/dist/
+frontend/build/
+
+# Env / secrets
+.env
+.env.*.local
+
+# Databases
+*.sqlite
+backend/db/target/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
