@@ -16,7 +16,7 @@ This repo contains a Vite + React frontend (`frontend/`) and an Express + SQLite
 - **Playback controls**: play the progression, adjust tempo, sustain, volume, and oscillator waveform.
 - **Library**: save progressions to a local SQLite DB and preview/load/rename/download/delete them later.
 
-## Understand dissonance in the app
+## Understanding dissonance in the app
 
 ChordShift doesn’t try to label chords (maj7, sus4, etc.). It treats a chord as a set of pitch classes (0–11). When you press `SHIFT`, the backend:
 
